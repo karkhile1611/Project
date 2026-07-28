@@ -1,0 +1,5 @@
+.sonar
+.scannerwork
+.git
+.gitignore
+target
